@@ -1,0 +1,49 @@
+/* ============================================================
+   Navbar.module.css
+   Purpose: Styles scoped only to the Navbar component.
+   CSS Modules ensure class names don't clash with other files.
+   ============================================================ */
+
+.nav {
+  position: fixed;           /* Stays at top while scrolling */
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 2.5rem;
+  border-bottom: 1px solid var(--border);
+  background: rgba(10, 10, 10, 0.85);
+  backdrop-filter: blur(12px); /* Frosted-glass effect */
+}
+
+/* Logo / brand mark on the left */
+.logo {
+  font-family: var(--heading);
+  font-size: 1.4rem;
+  color: var(--accent);
+  letter-spacing: -0.02em;
+}
+
+/* Navigation links on the right */
+.links {
+  display: flex;
+  gap: 2.5rem;
+  list-style: none;
+}
+
+.links a {
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  transition: color 0.2s ease;
+}
+
+/* Highlight the active page link */
+.links a:hover,
+.links a.active {
+  color: var(--accent);
+}

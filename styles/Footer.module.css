@@ -1,0 +1,18 @@
+/* ============================================================
+   Footer.module.css
+   ============================================================ */
+
+.footer {
+  margin-top: 6rem;
+  border-top: 1px solid var(--border);
+  padding: 2rem 2.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.footer span b {
+  color: var(--accent);
+}
